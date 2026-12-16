@@ -136,6 +136,7 @@ img { display: block; }
 .experience-list-header { padding-block: 0.8rem; border-bottom: 1px solid rgba(21,21,20,0.38); font: 700 0.52rem var(--font-mono), monospace; letter-spacing: 0.07em; text-transform: uppercase; }
 .experience-list article { box-sizing: border-box; height: 13rem; padding-block: 1.5rem; overflow: hidden; border-bottom: 1px solid rgba(21,21,20,0.38); }
 .experience-list h3 { margin: 0; font-size: clamp(1.5rem,2.5vw,2.8rem); line-height: 1; letter-spacing: -0.04em; }
+.experience-brand-mark { display: block; box-sizing: content-box; margin-top: 0.75rem; padding: 0.65rem 0.75rem; background: var(--paper); }
 .experience-role, .experience-evidence { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; font-size: 0.85rem; }
 .experience-role strong { font-weight: 720; }
 .experience-index { display: flex; flex-direction: column; align-items: flex-start; gap: 0.65rem; font: 700 0.55rem var(--font-mono), monospace; }

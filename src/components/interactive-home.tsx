@@ -187,7 +187,7 @@ function InteractiveHomeContent() {
       <section className="editorial-intro container" aria-labelledby="intro-title">
         <p className="section-label">At a glance · Vancouver / UBC</p>
         <div>
-          <p id="intro-title">I’m Jiaping Liu. I also go by Olivia. I build machine learning systems and design rigorous ways to evaluate them, with a particular focus on personalized recommendation, ranking, and retrieval. My experience spans production recommender systems at JD.com, large-scale risk modeling at RBC, and open-source statistical software and computational research through my Statistics PhD at UBC. I’m especially interested in large-scale online ML systems, multimodal and agentic models, and evaluation pipelines that turn model behavior into reliable evidence for product decisions.</p>
+          <p id="intro-title">I’m Jiaping (Olivia) Liu. I work on recommender systems for online advertising at Instacart🥕. My doctoral training in statistics at UBC shapes how I build and evaluate machine learning systems.</p>
         </div>
       </section>
 
@@ -202,7 +202,7 @@ function InteractiveHomeContent() {
             <div className="experience-list-header" aria-hidden="true">
               <span>No. / Industry&nbsp;</span>
               <span>Organization&nbsp;</span>
-              <span>Title&nbsp;</span>
+              <span>Role / Focus&nbsp;</span>
               <span>Project&nbsp;</span>
               <span>Evidence →</span>
             </div>
@@ -212,17 +212,29 @@ function InteractiveHomeContent() {
                   <strong>0{index + 1}</strong>
                   <span>{experience.industry}</span>
                 </div>
-                <h3>{experience.organization}</h3>
+                <div>
+                  <h3>{experience.organization}</h3>
+                  {"brandMark" in experience && (
+                    <Image
+                      className="experience-brand-mark"
+                      src={experience.brandMark}
+                      alt=""
+                      width={24}
+                      height={30}
+                    />
+                  )}
+                </div>
                 <div className="experience-role">
                   <strong>{experience.title}</strong>
                 </div>
-                <span className="experience-project-summary">{experience.label}</span>
+                <span className="experience-project-summary">{"label" in experience && experience.label}</span>
                 <div className="experience-evidence">
-                  {"bullets" in experience ? (
+                  {"bullets" in experience && (
                     <ul className="experience-bullets">
                       {experience.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
                     </ul>
-                  ) : (
+                  )}
+                  {"detail" in experience && (
                     <span className="experience-detail">{experience.detail}</span>
                   )}
                   {"href" in experience && (
