@@ -58,7 +58,7 @@ export const siteConfig = {
   linkedin: "https://www.linkedin.com/in/jiaping9",
   scholar: "https://scholar.google.ca/citations?user=hbZmyugAAAAJ&hl=en",
   location: "Vancouver, Canada",
-  role: "Statistics PhD · ML Systems Builder · AI Evaluation Researcher",
+  role: "Instacart🥕 · Ads & RecSys · Statistics PhD",
   description:
     "Jiaping (Olivia) Liu builds intelligent systems and evaluates how well they work across statistics, recommender systems, machine learning engineering, and AI evaluation.",
 } as const;
@@ -248,6 +248,12 @@ export const projects: readonly Project[] = [
 ] as const;
 
 export const experiences = [
+  {
+    organization: "Instacart",
+    title: "Machine Learning Engineer",
+    industry: "Grocery e-commerce",
+    label: "Recommendation system for online advertising",
+  },
   {
     organization: "JD.com",
     title: "Machine Learning Engineer (Algorithm Development Engineer)",

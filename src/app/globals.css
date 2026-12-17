@@ -225,22 +225,7 @@ img { display: block; }
 .life-photo-wall { display: grid; grid-template-columns: repeat(3,1fr); grid-template-rows: 1.08fr 0.92fr; gap: 0.25rem; width: 100%; height: 100%; background: var(--green); }
 .life-photo-wall-cell { position: relative; overflow: hidden; }
 .life-photo-wall-cell:first-child { grid-column: span 2; }
-.life-credential { display: grid; grid-template-columns: minmax(7rem,0.45fr) 1fr; gap: 1.5rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid rgba(21,21,20,0.35); }
-.life-credential > span { font: 700 0.58rem var(--font-mono), monospace; letter-spacing: 0.08em; text-transform: uppercase; }
-.life-credential > div { display: flex; flex-direction: column; gap: 0.35rem; }
-.life-credential strong { font-size: 1rem; font-weight: 600; }
-.life-credential a { width: fit-content; color: #3d4639; font-size: 0.72rem; border-bottom: 1px solid currentColor; }
-.life-wechat-link { margin-top: 0.45rem; font-weight: 700; }
 
-/* WeChat contact page */
-.wechat-page { min-height: 100svh; background: var(--green); }
-.wechat-page-layout { display: grid; grid-template-columns: minmax(0,1fr) minmax(16rem,0.52fr); gap: clamp(4rem,10vw,11rem); align-items: center; min-height: 100svh; padding-block: 8rem 5rem; }
-.wechat-page-copy h1 { margin: 2rem 0; font-size: clamp(4rem,8vw,9rem); line-height: 0.86; letter-spacing: -0.075em; font-weight: 530; }
-.wechat-page-copy h1 em { color: var(--cobalt); font-family: var(--font-display), serif; font-weight: 430; }
-.wechat-page-copy > p:not(.section-label) { max-width: 30rem; margin: 0; color: #3d4639; }
-.wechat-page-copy > a { display: inline-block; margin-top: 2rem; padding-bottom: 0.2rem; border-bottom: 1px solid currentColor; font-size: 0.72rem; font-weight: 700; }
-.wechat-page-qr { width: min(100%,26rem); margin: 0 0 0 auto; background: white; box-shadow: 0 24px 60px rgba(21,21,20,0.14); }
-.wechat-page-qr img { width: 100%; height: auto; }
 @media (pointer: coarse) {
   .evaluation-lens, .lens-reveal { display: none; }
   .identity-module > div > a::before { left: 25%; transform: translate(-50%, -50%) scale(1.15); }
@@ -300,10 +285,6 @@ img { display: block; }
   .life-feature-layout { min-height: auto; }
   .life-feature-copy { grid-column: auto; }
   .life-word-preview { position: relative; order: -1; top: auto; bottom: auto; left: auto; flex-basis: 100%; width: min(100%,24rem); margin: 0 0 1.4rem; translate: 0; }
-  .life-credential { grid-template-columns: 1fr; gap: 0.75rem; }
-  .wechat-page-layout { grid-template-columns: 1fr; gap: 3rem; padding-top: 8rem; }
-  .wechat-page-copy h1 { font-size: clamp(3.5rem,16vw,6rem); }
-  .wechat-page-qr { width: min(100%,22rem); margin: 0; }
 }
 
 @media (max-width: 25rem) {

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { readdir } from "node:fs/promises";
 import path from "node:path";
-import Link from "next/link";
 
 import { LifeWordPreviews, type LifePhoto } from "@/components/life-word-previews";
 
@@ -77,14 +76,6 @@ export default async function LifePage() {
             <h2 id="life-feature-title">The landscape is part of the practice.</h2>
             <p>Outside work, I return to movement and observation: watching familiar views change, trying new food with friends, and staying curious about the texture of ordinary days.</p>
             <LifeWordPreviews photos={photos} />
-            <div className="life-credential">
-              <span>Work out with me</span>
-              <div>
-                <strong>ACE Certified Personal Trainer</strong>
-                <a href="https://www.acefitness.org/resources/everyone/find-ace-pro/dwy366yx/jiaping-liu/?srsltid=AfmBOoq5JmMgkYAf11MCW_R1u-1AEY53xFKNC2z_p4DyX4wIKb9KXjRo" target="_blank" rel="noreferrer">View ACE profile ↗</a>
-                <Link className="life-wechat-link" href="/wechat">Add me on WeChat ↗</Link>
-              </div>
-            </div>
           </div>
         </div>
       </section>
