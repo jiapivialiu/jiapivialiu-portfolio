@@ -250,9 +250,9 @@ export const projects: readonly Project[] = [
 export const experiences = [
   {
     organization: "Instacart",
-    title: "Recommender Systems",
+    title: "Machine Learning Engineer",
     industry: "Online advertising",
-    brandMark: "/images/instacart-carrot.svg",
+    label: "Recommendation system for online advertising",
   },
   {
     organization: "JD.com",

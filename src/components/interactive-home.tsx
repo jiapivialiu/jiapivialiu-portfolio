@@ -202,7 +202,7 @@ function InteractiveHomeContent() {
             <div className="experience-list-header" aria-hidden="true">
               <span>No. / Industry&nbsp;</span>
               <span>Organization&nbsp;</span>
-              <span>Role / Focus&nbsp;</span>
+              <span>Role&nbsp;</span>
               <span>Project&nbsp;</span>
               <span>Evidence →</span>
             </div>
@@ -212,22 +212,11 @@ function InteractiveHomeContent() {
                   <strong>0{index + 1}</strong>
                   <span>{experience.industry}</span>
                 </div>
-                <div>
-                  <h3>{experience.organization}</h3>
-                  {"brandMark" in experience && (
-                    <Image
-                      className="experience-brand-mark"
-                      src={experience.brandMark}
-                      alt=""
-                      width={24}
-                      height={30}
-                    />
-                  )}
-                </div>
+                <h3>{experience.organization}</h3>
                 <div className="experience-role">
                   <strong>{experience.title}</strong>
                 </div>
-                <span className="experience-project-summary">{"label" in experience && experience.label}</span>
+                <span className="experience-project-summary">{experience.label}</span>
                 <div className="experience-evidence">
                   {"bullets" in experience && (
                     <ul className="experience-bullets">
