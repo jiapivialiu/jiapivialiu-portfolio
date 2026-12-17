@@ -251,7 +251,7 @@ export const experiences = [
   {
     organization: "Instacart",
     title: "Machine Learning Engineer",
-    industry: "Online advertising",
+    industry: "Grocery e-commerce",
     label: "Recommendation system for online advertising",
   },
   {
